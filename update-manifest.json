@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "channels": {
+    "release": {
+      "version_name": "4.0.0",
+      "version_code": 40000,
+      "published_at": 1796080108,
+      "min_supported_version_code": 40000,
+      "update_mode": "mandatory",
+      "download": {
+        "type": "direct_apk",
+        "url": "https://github.com/AnimeWS/AnimeWS-Repository/releases/download/v4.0.0/AnimeWS-4.0.0.apk",
+        "sha256": "6d1693c09a2d9821c1ccdebf7e98c587ac2928d59424c7ca7286da1d248a5764",
+        "size_bytes": 8190641
+      },
+      "landing_url": "https://animews.app",
+      "changelog": {
+        "es": [
+          "Nueva versión"
+        ],
+        "en": [
+          "New version"
+        ]
+      }
+    }
+  },
+  "manifest_updated_at": 1796080173,
+  "kill_switch": {
+    "enabled": false,
+    "message": {
+      "es": "",
+      "en": ""
+    }
+  }
+}
