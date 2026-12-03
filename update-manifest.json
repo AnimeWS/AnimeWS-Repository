@@ -2,29 +2,39 @@
   "schema_version": 1,
   "channels": {
     "release": {
-      "version_name": "4.0.0",
-      "version_code": 40000,
-      "published_at": 1796081355,
-      "min_supported_version_code": 40000,
+      "version_name": "4.0.1",
+      "version_code": 40001,
+      "published_at": 1796267862,
+      "min_supported_version_code": 40001,
       "update_mode": "mandatory",
       "download": {
         "type": "direct_apk",
-        "url": "https://github.com/AnimeWS/AnimeWS-Repository/releases/download/v4.0.0/AnimeWS-4.0.0.apk",
-        "sha256": "6ae7c13b00a0b46ef602abbba56b0686ba0e9c6220b9ae3405306a84dfbb478d",
-        "size_bytes": 8190645
+        "url": "https://github.com/AnimeWS/AnimeWS-Repository/releases/download/v4.0.1/AnimeWS-4.0.1.apk",
+        "sha256": "3abe9dfe11444f5acd289916551d284d5eb59979814c1e975081a400d56bcd3e",
+        "size_bytes": 8272812
       },
       "landing_url": "https://animews.app",
       "changelog": {
         "es": [
-          "Nueva versión"
+          "Más compatibilidad con vídeos web",
+          "Subtítulos en móvil y Android TV",
+          "Posición del lector. Se corrigieron los saltos al pasar de capítulo",
+          "Favoritos y módulos. Si un favorito necesita un módulo que falta o que debe actualizarse, puedes hacerlo desde el aviso",
+          "Descargas, navegación y estabilidad. Se corrigieron descargas pausadas que podían reanudarse solas, cierres al navegar y fallos de búsqueda en TV",
+          "Errores menores"
         ],
         "en": [
-          "New version"
+          "Expanded web video compatibility",
+          "Subtitles on mobile and Android TV",
+          "Reader position: Fixed unexpected jumps when switching chapters.",
+          "Favorites and modules: If a favorite requires a missing or outdated module, you can now install or update it directly from the prompt.",
+          "Downloads, navigation, and stability: Fixed an issue where paused downloads would resume on their own, crashes while browsing, and search bugs on TV.",
+          "Minor bug fixes"
         ]
       }
     }
   },
-  "manifest_updated_at": 1796081355,
+  "manifest_updated_at": 1796268143,
   "kill_switch": {
     "enabled": false,
     "message": {
