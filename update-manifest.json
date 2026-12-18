@@ -2,39 +2,69 @@
   "schema_version": 1,
   "channels": {
     "release": {
-      "version_name": "4.0.1",
-      "version_code": 40001,
-      "published_at": 1796267862,
-      "min_supported_version_code": 40001,
+      "version_name": "4.1.1",
+      "version_code": 40101,
+      "published_at": 1797570358,
+      "min_supported_version_code": 40101,
       "update_mode": "mandatory",
       "download": {
         "type": "direct_apk",
-        "url": "https://github.com/AnimeWS/AnimeWS-Repository/releases/download/v4.0.1/AnimeWS-4.0.1.apk",
-        "sha256": "3abe9dfe11444f5acd289916551d284d5eb59979814c1e975081a400d56bcd3e",
-        "size_bytes": 8272812
+        "url": "https://github.com/AnimeWS/AnimeWS-Repository/releases/download/v4.1.1/AnimeWS-4.1.1.apk",
+        "sha256": "2779f097e5c458489de97d1205ef35f3e03e3b457040e9815116f322805af211",
+        "size_bytes": 8502188
       },
       "landing_url": "https://animews.app",
       "changelog": {
         "es": [
-          "Más compatibilidad con vídeos web",
-          "Subtítulos en móvil y Android TV",
-          "Posición del lector. Se corrigieron los saltos al pasar de capítulo",
-          "Favoritos y módulos. Si un favorito necesita un módulo que falta o que debe actualizarse, puedes hacerlo desde el aviso",
-          "Descargas, navegación y estabilidad. Se corrigieron descargas pausadas que podían reanudarse solas, cierres al navegar y fallos de búsqueda en TV",
-          "Errores menores"
+          "-  Novedades",
+          "* Opción para que los favoritos agrupados no salgan en «Todos», así esa lista solo muestra lo que no está en un grupo.",
+          "* Mueve favoritos de un módulo retirado o con fallas: al abrir uno, ahora te ofrece pasarlo a otro módulo",
+          "* «Seguir viendo»: ocultar un título ahora oculta toda la serie y conserva tu progreso. Vuelve a aparecer cuando ves otro episodio",
+          "* Vuelve la opción de guardar las descargas en la memoria interna o en la tarjeta SD. Cada unidad muestra su espacio libre",
+          "* Reproductor: elige decodificación de video por hardware o por software, con un modo de video alternativo y recuperación automática si la pantalla se queda en negro",
+          "* Móvil: las barras de acciones se adaptan al tamaño de la pantalla, y las acciones extra van a un menú de \"más\"",
+          "- Android TV",
+          "* Diseño nuevo y más ligero: nueva barra de navegación superior y catálogo en cuadrícula o en estantes, pensado para funcionar fluido en televisores menos potentes.",
+          "* Navegación más fácil con el control: izquierda y derecha no te sacan de la fila, arriba siempre llega al grupo seleccionado y abajo siempre llega al contenido.",
+          "* Las acciones de favoritos ahora se abren en un panel lateral (mantén OK o pulsa Menú)",
+          "* Noticias y Calendario ya no están en TV.",
+          "- Correcciones",
+          "* Reproductor: si la selección inteligente de servidor falla, siempre puedes elegir otro servidor. En TV también puedes desactivar el modo inteligente (en los ajustes del reproductor o con «Elegir servidor siempre»).",
+          "* Reproductor (TV): se corrigieron las pulsaciones dobles y las salidas accidentales del reproductor desde la barra de progreso.",
+          "* Episodios vistos en TV: ya no se pierden al reiniciar, y se guarda el orden de los episodios",
+          "* Lector: las tiras de webtoon muy largas ya no se ven pixeladas",
+          "* Filtros: los resultados ya no se desplazan ni cargan páginas solos, y el teclado no se abre al aplicar filtros.",
+          "* Móvil: el botón «Crear carpeta» se queda arriba aunque tengas muchas carpetas.",
+          "- Rendimiento",
+          "* La app abre más rápido y la navegación es más fluida."
         ],
         "en": [
-          "Expanded web video compatibility",
-          "Subtitles on mobile and Android TV",
-          "Reader position: Fixed unexpected jumps when switching chapters.",
-          "Favorites and modules: If a favorite requires a missing or outdated module, you can now install or update it directly from the prompt.",
-          "Downloads, navigation, and stability: Fixed an issue where paused downloads would resume on their own, crashes while browsing, and search bugs on TV.",
-          "Minor bug fixes"
+          "**What's New**",
+          "* Option to hide grouped favorites from \"All,\" so that list only shows items that aren't in a group.",
+          "* Move favorites from a removed or broken module: opening one now offers to move it to another module.",
+          "* \"Continue Watching\": hiding a title now hides the entire series while keeping your progress. It reappears when you watch another episode.",
+          "* The option to save downloads to internal storage or an SD card is back. Each drive displays its available space.",
+          "* Player: choose hardware or software video decoding, with an alternative video mode and automatic recovery if the screen goes black.",
+          "* Mobile: action bars adapt to the screen size, and extra actions move into a \"More\" menu.",
+          "**Android TV**",
+          "* New, lighter design: new top navigation bar and catalog in grid or shelf view, designed to run smoothly on less powerful TVs.",
+          "* Easier remote navigation: left and right no longer take you out of the row, up always goes to the selected group, and down always goes to the content.",
+          "* Favorite actions now open in a side panel (hold OK or press Menu).",
+          "* News and Calendar are no longer on TV.",
+          "**Fixes**",
+          "* Player: if smart server selection fails, you can always choose another server. On TV, you can also disable smart mode (in player settings or via \"Always choose server\").",
+          "* Player (TV): fixed double-presses and accidental exits from the player via the progress bar.",
+          "* Watched episodes on TV: no longer lost on restart, and episode order is now saved.",
+          "* Reader: very long webtoon strips no longer appear pixelated.",
+          "* Filters: results no longer scroll or load pages on their own, and the keyboard no longer pops up when applying filters.",
+          "* Mobile: the \"Create Folder\" button now stays at the top even if you have many folders.",
+          "**Performance**",
+          "* The app opens faster and navigation is smoother."
         ]
       }
     }
   },
-  "manifest_updated_at": 1796268143,
+  "manifest_updated_at": 1797570935,
   "kill_switch": {
     "enabled": false,
     "message": {
